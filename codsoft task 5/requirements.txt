@@ -1,0 +1,7 @@
+p;[requests
+beautifulsoup4
+pandas
+openpyxl
+matplotlib
+seaborn
+jupyter

@@ -1,0 +1,23 @@
+Student_ID,Name,Age,Gender,City,Marks,Admission_Date
+101,Aarav Sharma,20,Male,Pune,85,2025-06-10
+102,Priya Patel,21,Female,Mumbai,92,2025-06-12
+103,Rahul Verma,,M,pune,78,2025-06-15
+104,Sneha Gupta,19,female,Nashik,,2025-06-18
+105,Kabir Khan,twenty,Male,PUNE,88,2025-06-20
+106,Ananya Joshi,20,F,Mumbai ,95,2025-06-22
+107,Rohan Mehta,22,Male,Nagpur,72,2025-06-25
+108,Isha Desai,21,Female,,89,2025-06-28
+109,Vikram Singh,20,M,Nashik,67,2025-07-01
+110,Meera Nair,19,Female,Mumbai,91,2025-07-03
+111,Arjun Rao,23,male,Pune,76,2025-07-05
+112,Kavya Shah,20,Female,Nagpur,84,2025-07-08
+113,Aditya Kulkarni,21,Male,nashik,81,2025-07-10
+114,Diya Kapoor,18,F,Mumbai,93,2025-07-12
+115,Om Patil,20,Male,Pune,  ,2025-07-15
+116,Sana Ali,22,Female,Nagpur,87,2025-07-18
+117,Dev Malhotra,21,M,Mumbai,79,2025-07-20
+118,Tara Iyer,19,Female,Pune,90,2025-07-22
+119,Yash More,20,Male,Nashik,74,2025-07-25
+120,Nisha Rao,21,F,Nagpur,86,2025-07-28
+103,Rahul Verma,,M,pune,78,2025-06-15
+107,Rohan Mehta,22,Male,Nagpur,72,2025-06-25
